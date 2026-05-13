@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "946114212378",
+    "project_id": "face-morphing-app-7e6c3",
+    "storage_bucket": "face-morphing-app-7e6c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:946114212378:android:b4bd369f6bd58fdece97a3",
+        "android_client_info": {
+          "package_name": "com.example.face_morphing_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEzUJI5rS7gLw2Rt2fh-A6nmR8NjbBGII"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
